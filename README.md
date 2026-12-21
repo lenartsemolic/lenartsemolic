@@ -15,3 +15,7 @@ To je moj profil za šolske projekte. Pri RPS zbiram raziskavo odprte kode, doku
 | Osebna stran | Kazalo datotek, sestavljeno z uporabo HTML in CSS |
 
 Naslednji korak pri učenju je, da znam za vsako spremembo napisati kratek in uporaben opis.
+
+[Delovni zvezek RPS](https://github.com/lenartsemolic/rps-delovni-zvezek) · [Osebna stran](https://lenartsemolic.github.io/) · [Gradiva](https://lenartsemolic.github.io/rps/)
+
+Značke zgoraj označujejo uporabljene zapise, ne stopnje znanja.
